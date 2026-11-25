@@ -91,7 +91,7 @@ func (sm *sunMail) NewAddress(ctx context.Context, name string) (string, error) 
 	return address, nil
 }
 
-const defaultSunMailBaseURL = "https://xmail.sunls.de/api"
+const defaultSunMailBaseURL = "https://mail.sunls.de/api"
 
 var (
 	sunMailRetryInitialDelay = 2 * time.Second
